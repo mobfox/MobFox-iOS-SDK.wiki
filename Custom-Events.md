@@ -10,5 +10,5 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 ## Unity Ads
 1. [Install and use](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#mobfox-ios-sdk-core-lib) the MobFox iOS SDK.
 1. Install the [Unity Ads iOS SDK](https://github.com/Applifier/unity-ads-sdk).
-1. Include the files in [/CustomEvents/UnityAds](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/UnityAds).
+1. Include the files in [/CustomEvents/UnityAds](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/UnityAds) in your project..
 1. Setup Unity Ads Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
