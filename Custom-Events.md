@@ -1,6 +1,4 @@
-# MoPub Custom Events
-
-## Prerequisites 
+# Custom Events
 
 1. [Install and use](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#mobfox-ios-sdk-core-lib) the MobFox iOS SDK.
 1. Open a [MoPub](http://www.mopub.com/) account.
