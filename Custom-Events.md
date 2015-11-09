@@ -1,13 +1,12 @@
-# Custom Events
 Once custom event is set up for a specific network, MobFox banners and interstitials will get ads from that network in addition to ads from MobFox, increasing your fill rate.
 
-## MoPub
+# MoPub
 1. [Install and use](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#mobfox-ios-sdk-core-lib) the MobFox iOS SDK.
 1. Install the [MoPub iOS SDK](https://github.com/mopub/mopub-ios-sdk).
 1. Include the files in [/CustomEvents/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/MoPub) in your project.
 1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
-## Unity Ads
+# Unity Ads
 1. [Install and use](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#mobfox-ios-sdk-core-lib) the MobFox iOS SDK.
 1. Install the [Unity Ads iOS SDK](https://github.com/Applifier/unity-ads-sdk).
 1. Include the files in [/CustomEvents/UnityAds](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/UnityAds) in your project..
