@@ -18,6 +18,6 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
 {"invh":"<your-publication-hash>"}
  ```
 1. For interstitial (fullscreen) ads use the CUSTOM EVENT CLASS ```MoPubInterstitialAdapterMobFox``` and in CUSTOM EVENT CLASS DATA input:
-```
- {"invh":"<your-publication-hash>"}
-```
+ ```
+{"invh":"<your-publication-hash>"}
+ ```
