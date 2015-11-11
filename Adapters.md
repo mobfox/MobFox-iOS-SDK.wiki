@@ -8,7 +8,7 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
 1. For banner ads use the Class Name ```GADMAdapterMobFox```.
 1. For interstitial ads use the Class Name ```GADInterstitialAdapterMobFox```. 
 
-# AdMob
+# MoPub
 
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
 1. Add the files in [/Adapters/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/MoPub) to your project.
