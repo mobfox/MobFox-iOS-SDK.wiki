@@ -4,9 +4,18 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
 
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
 1. Add the files in [/Adapters/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/AdMob) to your project.
-1. See the docs in AdMob for implementing [custom events](https://developers.google.com/admob/android/custom-events).
-1. For banner ads use the Class Name ```GADMAdapterMobFox```.
-1. For interstitial ads use the Class Name ```GADInterstitialAdapterMobFox```. 
+1. In your AdMob control panel:
+ *  Click the ```Monetize``` tab.
+ *  Under ```All Apps``` select your app.
+ *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
+ *  Click the ```+ New ad network``` button
+ * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
+ * In the form fill:
+    * ```Class Name``` -```GADMAdapterMobFox``` or ```GADInterstitialAdapterMobFox``` for interstitial
+    * ```Label``` - ```MobFox```
+    * ```Parameter``` - your MobFox publication hash
+
+More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
 
 # MoPub
 
