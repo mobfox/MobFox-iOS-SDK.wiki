@@ -8,7 +8,7 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
- *  Click the ```+ New ad network``` button
+ *  Click the ```+ New ad network``` button.
  * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
  * In the form fill:
     * ```Class Name``` -```GADMAdapterMobFox``` or ```GADInterstitialAdapterMobFox``` for interstitial
