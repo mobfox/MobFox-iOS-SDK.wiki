@@ -13,14 +13,14 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 # Ad Mob
 1. Install [AdMob For iOS](https://developers.google.com/admob/ios/download)
 1. Include the files in [/CustomEvents/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/AdMob) in your project.
-1. Setup Unity Ads Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Setup Ad Mob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
 # AdColony
 1. Install [AdColony iOS SDK](https://github.com/AdColony/AdColony-iOS-SDK)
 1. Include the files in [/CustomEvents/AdColony](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/AdColony) in your project.
-1. Setup Unity Ads Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Setup AdColony Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
 # Vungle
 1. Install [Vungle For iOS](https://github.com/Vungle/iOS-SDK)
 1. Include the files in [/CustomEvents/Vungle](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Vungle) in your project.
-1. Setup Unity Ads Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Setup Vungle Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
