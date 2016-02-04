@@ -1,5 +1,10 @@
 Once custom event is set up for a specific network, MobFox banners and interstitials will get ads from that network in addition to ads from MobFox, increasing your fill rate.
 
+# Facebook
+1. Install the ```FBAudienceNetwork.framework``` from the [Facebook iOS SDK](https://developers.facebook.com/docs/ios).
+1. Include the files [/CustomEvents/Facebook](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Facebook) in your project.
+1. Setup Facebook Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm). 
+
 # MoPub
 1. Install the [MoPub iOS SDK](https://github.com/mopub/mopub-ios-sdk).
 1. Include the files in [/CustomEvents/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/MoPub) in your project.
