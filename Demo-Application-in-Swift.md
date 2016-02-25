@@ -172,3 +172,100 @@ func MobFoxInterstitialAdDidLoad(interstitial: MobFoxInterstitialAd!) {
 
 ```
 ---
+
+## Native Ad
+
+This is a special type of ad as it returns a JSON object containing the ad data and it's the publisher's responsibility to display the ad assets, call the impression pixels and the click URL if clicked.
+
+```Swift
+
+var nativeAd = MobFoxNativeAd("your-publication-hash")
+```
+
+#### Native Ad Delegate
+```Swift
+//you must define a delegate to get the JSON response
+//The delegate should implement the following protocol:
+public protocol MobFoxNativeAdDelegate : NSObjectProtocol {
+    
+    public func MobFoxNativeAdDidLoad(ad: MobFoxNativeAd!, withAdData adData: MobFoxNativeData!)
+    
+    public func MobFoxNativeAdDidFailToReceiveAdWithError(error: NSError!)
+}
+
+nativeAd.delegate = delegate
+```
+
+### Setting Additional Parameters
+Setting additional parameters on the ad object that can help you get better targeted ads or help you with reporting:
+```Swift
+public var longitude: String!
+public var latitude: String!
+public var demo_gender: String! //"m/f"
+public var demo_age: String!
+public var s_subid: String!
+public var sub_name: String!
+public var sub_domain: String!
+public var sub_storeurl: String!
+public var v_dur_min: String!
+public var v_dur_max: String!
+public var r_floor: String!
+```
+More information can be found here: http://dev.mobfox.com/index.php?title=Ad_Request_API_-_Native 
+
+The response ```MobFoxNativeData*``` :
+```Swift
+
+public class MobFoxNativeData : NSObject {
+    
+    public var icon: MobFoxNativeImage!
+    public var main: MobFoxNativeImage!
+    
+    public var assetHeadline: String!
+    public var assetDescription: String!
+    public var callToActionText: String!
+    public var advertiserName: String!
+    public var socialContext: String!
+    @NSCopying public var rating: NSNumber!
+    @NSCopying public var clickURL: NSURL!
+    
+    public var trackersArray: NSMutableArray!    
+    public init!(dictionary: [NSObject : AnyObject]!)
+}
+```
+
+You must call all ```trackers``` when you decide to render the ad and navigate to the ```click_url``` when the ad is clicked.
+
+
+Please refer to [MobFox Native API](http://dev.mobfox.com/index.php?title=Ad_Request_API_-_Native) for full documentation.
+
+#### Get Native Ad
+```Swift
+
+nativeAd.loadAd()
+
+```
+
+#### Register Interaction
+When the native ad loads you must register the ad for interaction:
+```Swift
+func MobFoxNativeAdDidLoad(ad: MobFoxNativeAd!, withAdData adData: MobFoxNativeData!) {
+    ad.registerViewWithInteraction(view, withViewController: viewController) 
+}
+```
+
+---
+
+## Custom Events
+
+This feature lets you use your accounts on other advertising platforms such as MoPub inside MobFox's SDK.
+
+[Custom Events](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/wiki/Custom-Events)
+
+## Adapters
+
+Adapters are the opposite of Custom Events, they let you use MobFox as a Custom Event in other networks. Currently only AdMob is supported.
+
+[Adapters](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/wiki/Adapters)
+
+---
