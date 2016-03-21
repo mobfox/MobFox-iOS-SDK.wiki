@@ -17,7 +17,7 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
     * ```Label``` - ```MobFox```
     * ```Parameter``` - your MobFox publication hash
 
-More AdMob custom event documentation can be found here: (https://developers.google.com/admob/iOS/custom-events).
+More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
 
 # DFP Ad Type 
 
@@ -34,7 +34,7 @@ More AdMob custom event documentation can be found here: (https://developers.goo
     * ```Label``` - ```MobFox (DFP Adapter)```
     * ```Parameter``` - your MobFox publication hash
 
-More AdMob custom event documentation can be found here: (https://developers.google.com/admob/iOS/custom-events).
+More AdMob custom event documentation can be found here: (https://developers.google.com/admob/ios/custom-events).
 
 # MoPub
 
