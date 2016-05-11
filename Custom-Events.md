@@ -81,7 +81,7 @@ You must extend the ```MobFoxCustomEvent``` class.
 #endif /* MobFoxCustomEvent_h */
 
 ```
-If the name of the network you are writing the custom event to is ``XXX``` your custom event class must be named ```MobFoxCustomEventXXX```.
+If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```MobFoxCustomEventXXX```.
 
 ## Interstitial
 You must extend the ```MobFoxInterstitialCustomEvent``` class.
