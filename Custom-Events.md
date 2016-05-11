@@ -29,3 +29,50 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 1. Install [Vungle For iOS](https://github.com/Vungle/iOS-SDK)
 1. Include the files in [/CustomEvents/Vungle](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Vungle) in your project.
 1. Setup Vungle Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Writing Custom Events
+## Banner
+You must extend the ```MobFoxCustomEvent``` class.
+```objective-c
+//
+//  MobFoxCustomEvent.h
+//  MobFoxSDKCore
+//
+#ifndef MobFoxCustomEvent_h
+#define MobFoxCustomEvent_h
+
+#import <UIKit/UIKit.h>
+
+@class MobFoxCustomEvent;
+
+@protocol MobFoxCustomEventDelegate <NSObject>
+
+- (void)MFCustomEventAd:(MobFoxCustomEvent *)event didLoad:(UIView *)ad;
+
+- (void)MFCustomEventAdDidFailToReceiveAdWithError:(NSError *)error;
+
+@optional
+
+- (void)MFCustomEventAdClosed;
+
+- (void)MFCustomEventMobFoxAdClicked;
+
+- (void)MFCustomEventMobFoxAdFinished;
+
+@end
+
+
+@interface MobFoxCustomEvent : NSObject
+
+- (void)requestAdWithSize:(CGSize)size networkID:(NSString*)nid customEventInfo:(NSDictionary *)info;
+
+@property (nonatomic, weak) id<MobFoxCustomEventDelegate> delegate;
+
+@end
+
+#endif /* MobFoxCustomEvent_h */
+
+```
+If the name of the network you are writing the custom event to is ``XXX``` your custom event class must be named ```MobFoxCustomEventXXX```.
+
+## Interstitial
