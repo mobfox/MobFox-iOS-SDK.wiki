@@ -136,4 +136,4 @@ You must extend the ```MobFoxInterstitialCustomEvent``` class.
 #endif
 
 ```
-If the name of the network you are writing the custom event to is ``XXX``` your custom event class must be named ```MobFoxInterstitialCustomEventXXX```.
+If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```MobFoxInterstitialCustomEventXXX```.
