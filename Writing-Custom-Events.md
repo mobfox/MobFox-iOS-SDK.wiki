@@ -199,3 +199,95 @@ You must extend the ```MobFoxInterstitialCustomEvent``` class.
 
 ```
 If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```MobFoxInterstitialCustomEventXXX```.
+
+## Delegate
+You must call the methods of the ```MobFoxCustomEventDelegate``` where appropriate
+
+## MoPub Custom Interstitial Event Example
+#### MobFoxInterstitialCustomEventMoPub.h
+```objective-c
+
+#ifndef MoPubInterstitialAdapterMobFox_h
+#define MoPubInterstitialAdapterMobFox_h
+
+#import <MobFoxSDKCore/MobFoxSDKCore.h>
+
+#if __has_include(<MoPub/MoPub.h>)
+#import <MoPub/MoPub.h>
+#else
+#import "MPInterstitialCustomEvent.h"
+#endif
+
+
+@interface MoPubInterstitialAdapterMobFox : MPInterstitialCustomEvent<MobFoxInterstitialAdDelegate>
+
+@property (strong, nonatomic) MobFoxInterstitialAd* mobFoxInterAd;
+
+- (void)requestInterstitialWithCustomEventInfo:(NSDictionary *)info;
+
+- (void)showInterstitialFromRootViewController:(UIViewController *)rootViewController;
+
+@end
+
+#endif
+```
+#### MobFoxInterstitialCustomEventMoPub.m
+```objective-c
+#import "MoPubInterstitialAdapterMobFox.h"
+
+@implementation MoPubInterstitialAdapterMobFox
+
+- (void)requestInterstitialWithCustomEventInfo:(NSDictionary *)info{
+
+    NSLog(@"MoPub inter >> MobFox >> init");
+    NSLog(@"MoPub inter >> MobFox >> data: %@",[info description]);
+    self.mobFoxInterAd = [[MobFoxInterstitialAd alloc] init:[info valueForKey:@"invh"]];
+    self.mobFoxInterAd.delegate = self;
+    [self.mobFoxInterAd loadAd];
+        
+}
+
+- (void)showInterstitialFromRootViewController:(UIViewController *)rootViewController{
+    NSLog(@"MoPub inter >> MobFox >> set root");
+    self.mobFoxInterAd.rootViewController = rootViewController;
+    [self.mobFoxInterAd show];
+}
+
+- (void)MobFoxInterstitialAdDidLoad:(MobFoxInterstitialAd *)interstitial{
+    NSLog(@"MoPub inter >> MobFox >> ad loaded");
+    [self.delegate interstitialCustomEvent:self didLoadAd:interstitial];
+   
+}
+
+- (void)MobFoxInterstitialAdDidFailToReceiveAdWithError:(NSError *)error{
+    NSLog(@"MoPub inter >> MobFox >> ad error: %@",[error description]);
+    [self.delegate interstitialCustomEvent:self didFailToLoadAdWithError:error];
+}
+
+- (void)MobFoxInterstitialAdWillShow:(MobFoxInterstitialAd *)interstitial{
+    [self.delegate interstitialCustomEventWillAppear:self];
+    
+}
+
+- (void)MobFoxInterstitialAdClosed{
+    [self.delegate interstitialCustomEventDidDisappear:self];
+}
+
+- (void)MobFoxInterstitialAdClicked{
+    [self.delegate interstitialCustomEventWillLeaveApplication:self];
+}
+
+- (void)MobFoxInterstitialAdFinished{
+}
+
+- (void)dealloc {
+    
+    self.mobFoxInterAd.ad.bridge = nil;
+    self.mobFoxInterAd.ad        = nil;
+    self.mobFoxInterAd           = nil;
+
+}
+
+@end
+
+```
