@@ -74,7 +74,7 @@ You must call the methods of the ```MobFoxCustomEventDelegate``` where appropria
 
 #endif /* MobFoxCustomEventMoPub_h */
 ```
-#### MobFoxCustomEventMoPub.h
+#### MobFoxCustomEventMoPub.m
 ```objective-c
 #import "MobFoxCustomEventMoPub.h"
 
