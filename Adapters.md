@@ -15,7 +15,7 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
  * In the form fill:
  * ```Publisher Site ID``` (your MobFox publication hash)
 
-More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
+More AdMob custom event documentation can be found here: (https://firebase.google.com/docs/admob/ios/custom-events#prerequisites).
 
 # DFP Ad Type 
 
