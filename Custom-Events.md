@@ -7,7 +7,6 @@
 * [Chartboost](#Chartboost)
 * [Smaato](#Smaato)
 * [Supersonic](#Supersonic)
-
 * [Writing Custom Events](#writing-custom-events)
 
 Once custom event is set up for a specific network, MobFox banners and interstitials will get ads from that network in addition to ads from MobFox, increasing your fill rate.
