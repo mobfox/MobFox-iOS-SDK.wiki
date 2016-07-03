@@ -25,7 +25,7 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 
 # AdMob
 1. Install [AdMob For iOS](https://developers.google.com/admob/ios/download)
-1. Include the files in [/CustomEvents/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/AdMob) in your project.
+1. Include the files [/CustomEvents/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/AdMob) in your project.
 1. Setup Ad Mob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
 # AdColony
@@ -37,6 +37,21 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 1. Install [Vungle For iOS](https://github.com/Vungle/iOS-SDK)
 1. Include the files in [/CustomEvents/Vungle](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Vungle) in your project.
 1. Setup Vungle Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Chartboost
+1. Install [Chartboost For iOS](https://answers.chartboost.com/hc/en-us/articles/201220095#top)
+1. Include the files in [/CustomEvents/Chartboost](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Chartboost) in your project.
+1. Setup Chartboost Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Smaato
+1. Install [Smaato For iOS](https://www.smaato.com/resources/sdks/)
+1. Include the files in [/CustomEvents/Smaato](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Smaato) in your project.
+1. Setup Smaato Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Supersonic
+1. Install [Supersonic For iOS](https://developers.supersonic.com/ios/sdk-integration/ios-sdk/)
+1. Include the files in [/CustomEvents/Supersonic](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Supersonic) in your project.
+1. Setup Supersonic Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
 # Writing Custom Events
 [Writing Custom Events](Writing-Custom-Events)
