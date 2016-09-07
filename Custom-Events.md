@@ -59,5 +59,21 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 1. Include the files in [/CustomEvents/Supersonic](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Supersonic) in your project.
 1. Setup Supersonic Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 
+# Startapp
+1. Install [Startapp For iOS](https://portal.startapp.com/#/download-sdk)
+1. Include the files in [/CustomEvents/Startapp](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Startapp) in your project.
+1. Setup Startapp Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Millennial
+1. Install [Millennial For iOS](http://www.millennialmedia.com/sdk6)
+1. Include the files in [/CustomEvents/Millennial](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Millennial) in your project.
+1. Setup Millennial Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
+# Amazon
+
+1. Install [Amazon For iOS](https://developer.amazon.com/public/apis/earn/mobile-ads/ios)
+1. Include the files in [/CustomEvents/Amazon](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Amazon) in your project.
+1. Setup Amazon Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+
 # Writing Custom Events
 [Writing Custom Events](Writing-Custom-Events)
