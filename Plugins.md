@@ -2,6 +2,8 @@
 
 This feature lets you develop with unity and use MobFox's SDK.
 
+Run Unity Demo project : https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Plugins/UnityDemo
+
 Instructions:
 
 1. In your **Unity** project, create a folder ```Assets/Plugin/iOS```.
