@@ -7,7 +7,7 @@ Run Unity Demo project : https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/
 Instructions:
 
 1. In your **Unity** project, create a folder ```Assets/Plugin/iOS```.
- Copy to that directory the files ```MobFoxUnityPlugin.h``` and ```MobFoxUnityPlugin.mm``` from  ```MobFox-iOS-SDK-Core-Lib/Plugins/Unity/```, ```MobFoxSDKCore.bundle``` and ```MobFoxSDKCore.framework``` from MobFox-iOS-SDK-Core-Lib:
+ Copy to that directory the files ```MobFoxUnityPlugin.h``` and ```MobFoxUnityPlugin.mm``` from  ```MobFox-iOS-SDK-Core-Lib/Plugins/Unity/```, ```MobFoxSDKCore.bundle``` and ```MobFoxSDKCore.framework``` from ```MobFox-iOS-SDK-Core-Lib```:
 
  * ```MobFoxSDKCore.bundle```
  * ```MobFoxSDKCore.framework```
