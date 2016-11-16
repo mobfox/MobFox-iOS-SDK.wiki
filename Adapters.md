@@ -45,10 +45,13 @@ Identical to the GAD Ad above.
 1. Open Smaato website, select 'Inventory' tab. create a new app (with publisher id) and also declare ad spaces for each required ad type.
 1. Select 'Networks' tab, select 'New Network' and then choose MobFox SDK under 'SDK Client-Side Mediation' (and NOT under 'Adnetwork Mediation' !!).
 1. Create Line Item for each ad type, and under Settings define the following mandatory parameters: 
-- Class Name (SmaatoAdapterMobFox, for banner and interstitial ad. SmaatoNativeAdapterMobFox for native ad)
-- Method Name (loadBanner for banner, etc.)
-- Custom Data (define a dictionary contains inventory hash, for example: {"AD_UNIT_ID":  "fe96717d9875b9da4339ea5367eff1ec"})
+  - Class Name (SmaatoAdapterMobFox, for banner and interstitial ad. SmaatoNativeAdapterMobFox for native ad)
+  - Method Name (loadBanner for banner, etc.)
+  - Custom Data (define a dictionary contains inventory hash, for example: {"AD_UNIT_ID":      "fe96717d9875b9da4339ea5367eff1ec"})
  
-note: AD_UNIT_ID key is has to be defined for inventory hash.
+  note: AD_UNIT_ID key is has to be defined for inventory hash.
 
-1. In 'Targeting' choose under the app that has been already defined, the ad space. select '+ Add' and save it.   
+1. In 'Targeting' choose under the app that has been already defined, the ad space. select '+ Add' and save it.
+
+   
+![](/Users/shimisheetrit/Desktop/Screen Shot 2016-11-16 at 3.52.44 PM.png)
