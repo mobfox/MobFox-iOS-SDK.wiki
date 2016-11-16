@@ -55,3 +55,4 @@ Identical to the GAD Ad above.
 
    
  ![Image of Screen_Shot_Smaato.png](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/blob/master/Screen_Shot_Smaato.png)
+![smart_sc](/Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png)
