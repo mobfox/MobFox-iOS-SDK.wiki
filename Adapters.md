@@ -54,7 +54,5 @@ Identical to the GAD Ad above.
 1. In 'Targeting' choose under the app that has been already defined, the ad space. select '+ Add' and save it.
 
    
- ![Image of Screen_Shot_Smaato.png](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/blob/master/Screen_Shot_Smaato.png)
-![smart_sc](/Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png)
 
 ![smaato screen shot](/Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png)
