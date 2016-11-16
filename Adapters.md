@@ -58,3 +58,4 @@ Identical to the GAD Ad above.
 ![smaato](file:///Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png)
 
 
+/Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png
