@@ -6,7 +6,7 @@ Adapters enable you to use the MobFox SDK inside another ad networks SDK you are
 
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
 1. Add the files in [/Adapters/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/AdMob) to your project.
-1. Install the AdMob SDK and also add to your project the ```Mediation Adapters``` directory which is distributed with the AdMob SDK.
+1. Install the AdMob SDK and also add to your project the ```Mediation``` directory which is in the path GoogleMobileAdsSdkiOS-#VERSION_NUMBER#/GoogleMobileAds.framework/Headers/Mediation.
 1. In your AdMob control panel:
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
@@ -56,4 +56,3 @@ Identical to the GAD Ad above.
    
 
 ![smaato](file:///Users/shimisheetrit/Desktop/Screen_Shot_Smaato.png)
-
