@@ -40,7 +40,7 @@ Use the _CUSTOM EVENT CLASS_ ```MoPubInterstitialAdapterMobFox``` and in _CUSTOM
  ```
 
 #### Native Ads
-Use the CUSTOM EVENT CLASS ```MoPubNativeAdapterMobFox``` and in CUSTOM EVENT CLASS DATA input:
+Use the _CUSTOM EVENT CLASS_ ```MoPubNativeAdapterMobFox``` and in _CUSTOM EVENT CLASS_ DATA input:
  ```
 {"invh":"<your-publication-hash>"}
  ```
