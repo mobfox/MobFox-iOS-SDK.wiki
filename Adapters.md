@@ -1,4 +1,4 @@
-Adapters enable you to use the MobFox SDK inside another ad networks SDK you are using. This way you can display MobFox ads in addition to ads from the host SDK.
+____Adapters enable you to use the MobFox SDK inside another ad networks SDK you are using. This way you can display MobFox ads in addition to ads from the host SDK.
 
 # AdMob
 
@@ -29,12 +29,12 @@ Identical to the GAD Ad above.
 1. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
 
 #### Banner Ads 
-Use the CUSTOM EVENT CLASS ```MoPubAdapterMobFox``` and in CUSTOM EVENT CLASS DATA input:
+Use the _CUSTOM EVENT CLASS_ ```MoPubAdapterMobFox``` and in _CUSTOM EVENT CLASS DATA_ input:
 ```
 {"invh":"<your-publication-hash>"}
  ```
 #### Interstitial (fullscreen) Ads
-Use the CUSTOM EVENT CLASS ```MoPubInterstitialAdapterMobFox``` and in CUSTOM EVENT CLASS DATA input:
+Use the _CUSTOM EVENT CLASS_ ```MoPubInterstitialAdapterMobFox``` and in _CUSTOM EVENT CLASS DATA_ input:
  ```
 {"invh":"<your-publication-hash>"}
  ```
