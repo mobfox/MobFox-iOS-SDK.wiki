@@ -1,4 +1,11 @@
-____Adapters enable you to use the MobFox SDK inside another ad networks SDK you are using. This way you can display MobFox ads in addition to ads from the host SDK.
+Adapters enable you to use the MobFox SDK inside another ad network SDK. This enables you to display MobFox ads alongside ads from the host SDK.
+
+| Ad Network | Banner                                                                            | Interstitial                                                 | Native                                                        |
+|------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------|---------------------------------------------------------------|
+| MoPub      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#mopub)     |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#mopub) |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#mopub)  |
+| AdMob      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#admob)     |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#admob)| -                                                             |
+| Smaato     | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)   |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)| [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato) |
+
 
 # AdMob
 
