@@ -1,23 +1,25 @@
-* [Facebook](#facebook)
-* [MoPub](#mopub)
-* [Unity Ads](#unity-ads)
-* [AdMob](#admob)
-* [AdColony](#adcolony)
-* [Vungle](#vungle)
-* [Chartboost](#Chartboost)
-* [Smaato](#Smaato)
-* [Supersonic](#Supersonic)
-* [Startapp](#Startapp)
-* [Millennial](#Millennial)
-* [Amazon](#Amazon)
-* [Writing Custom Events](#writing-custom-events)
-
 Once custom event is set up for a specific network, MobFox banners and interstitials will get ads from that network in addition to ads from MobFox, increasing your fill rate.
+
+| Ad Network | Banner                                                                        | Interstitial                                                                  | Native                                                                      |
+|------------|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| MoPub      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#mopub)      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#mopub)      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#mopub)    |
+| AdMob      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#admob)      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#admob)      | -                                                                           |
+| Smaato     | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#smaato)     | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#smaato)     | -                                                                           |
+| AdColony   | -                                                                             | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#adcolony)   | -                                                                           |
+| Chartboost | -                                                                             | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#Chartboost) | -                                                                           |
+| Facebook   | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#facebook)   | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#facebook)   | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#facebook) |
+| Supersonic | -                                                                             | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#supersonic) | -                                                                           |
+| UnityAds   | -                                                                             | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#unity-ads)  | -                                                                           |
+| Vungle     | -                                                                             | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Custom-Events#vungle)     | -                                                                           |
+| AppLovin| [Yes](https://github.com/mobfox/MobFox-Android-SDK/tree/master/thirdPartyNetworks/AppLovin) |  [Yes](https://github.com/mobfox/MobFox-Android-SDK/tree/master/thirdPartyNetworks/AppLovin) | -|
+
+* [Writing Custom Events](#writing-custom-events)
 
 # Facebook
 1. Install the ```FBAudienceNetwork.framework``` from the [Facebook iOS SDK](https://developers.facebook.com/docs/ios).
 1. Include the files [/CustomEvents/Facebook](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/Facebook) in your project.
 1. Setup Facebook Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm). 
+
 
 # MoPub
 1. Install the [MoPub iOS SDK](https://github.com/mopub/mopub-ios-sdk).
