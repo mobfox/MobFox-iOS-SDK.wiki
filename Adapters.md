@@ -36,8 +36,7 @@ Identical to the GAD Ad above.
 
 Sample code of sending ad request and creating MoPub ad:
 
-  MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
-
+    MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
     MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
     
     MPNativeAdRequest *adRequest = [MPNativeAdRequest requestWithAdUnitIdentifier:@"your-mopub-inventory-hash" rendererConfigurations:@[config]];
