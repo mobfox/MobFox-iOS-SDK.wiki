@@ -34,6 +34,31 @@ Identical to the GAD Ad above.
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
 1. Add the files in [/Adapters/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/MoPub) to your project. ** Within the class MPMobFoxNativeAdRenderer (inside the function: rendererConfigurationWithRendererSettings:) define the mediation SDK's classes. add each class name to the mutable array (MoPubNativeAdapterMobFox already defined).
 
+Sample code of sending ad request and creating MoPub ad:
+
+  MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
+
+    MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
+    
+    MPNativeAdRequest *adRequest = [MPNativeAdRequest requestWithAdUnitIdentifier:@"your-mopub-inventory-hash" rendererConfigurations:@[config]];
+    MPNativeAdRequestTargeting *targeting = [MPNativeAdRequestTargeting targeting];
+    targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
+    adRequest.targeting = targeting;
+    
+    [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
+        if (error) {
+            // Handle error.
+            NSLog(@"mopub native error: %@", error);
+
+        } else {
+            // Handle response.
+            NSLog(@"mopub native reponse: %@", response);
+    
+        }
+    }];
+
+
+
 1. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
  
 
