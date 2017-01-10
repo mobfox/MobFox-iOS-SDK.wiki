@@ -34,7 +34,7 @@ Identical to the GAD Ad above.
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
 2. Add the files in [/Adapters/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/MoPub) to your project. ** Within the class MPMobFoxNativeAdRenderer (inside the function: rendererConfigurationWithRendererSettings:) define the mediation SDK's classes. add each class name to the mutable array (MoPubNativeAdapterMobFox already defined).
 
-Sample code of sending ad request and creating MoPub ad:
+    Sample code of sending ad request and creating MoPub ad:
 
     MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
     MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
