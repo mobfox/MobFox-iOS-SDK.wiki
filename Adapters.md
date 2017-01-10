@@ -56,9 +56,7 @@ Sample code of sending ad request and creating MoPub ad:
 >         }
 >     }];
 
-
-
-1. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
+3. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
  
 
 #### Banner Ads 
