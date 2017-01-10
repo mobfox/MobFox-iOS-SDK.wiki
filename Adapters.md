@@ -36,25 +36,25 @@ Identical to the GAD Ad above.
 
     Sample code of sending ad request and creating MoPub ad:
 
-    MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
-    MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
-    
-    MPNativeAdRequest *adRequest = [MPNativeAdRequest requestWithAdUnitIdentifier:@"your-mopub-inventory-hash" rendererConfigurations:@[config]];
-    MPNativeAdRequestTargeting *targeting = [MPNativeAdRequestTargeting targeting];
-    targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
-    adRequest.targeting = targeting;
-    
-    [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
-        if (error) {
-            // Handle error.
-            NSLog(@"mopub native error: %@", error);
+>     MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
+>     MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
+>     
+>     MPNativeAdRequest *adRequest = [MPNativeAdRequest requestWithAdUnitIdentifier:@"your-mopub-inventory-hash" rendererConfigurations:@[config]];
+>     MPNativeAdRequestTargeting *targeting = [MPNativeAdRequestTargeting targeting];
+>     targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
+>     adRequest.targeting = targeting;
+>     
+>     [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
+>         if (error) {
+>             // Handle error.
+>             NSLog(@"mopub native error: %@", error);
 
-        } else {
-            // Handle response.
-            NSLog(@"mopub native reponse: %@", response);
-    
-        }
-    }];
+>         } else {
+>             // Handle response.
+>             NSLog(@"mopub native reponse: %@", response);
+>     
+>         }
+>     }];
 
 
 
