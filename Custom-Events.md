@@ -35,6 +35,8 @@ Once custom event is set up for a specific network, MobFox banners and interstit
 1. Install [AdMob For iOS](https://developers.google.com/admob/ios/download)
 1. Include the files [/CustomEvents/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/CustomEvents/AdMob) in your project.
 1. Setup Ad Mob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Design native ad's UI components using the files NativeAppInstallAdView.xib for app install ad and NativeContentAdView.xib for content ad. the current xib files are defined as full screen views, but you may change view size and UI elements easily as you wish.
+1. Within the function MobFoxNativeAdDidLoad:withAdData: only implement the tracker pixel functionality for reporting to MobFox server side on impressions. 
 
 # AdColony
 1. Install [AdColony iOS SDK](https://github.com/AdColony/AdColony-iOS-SDK)
