@@ -44,21 +44,21 @@ Sample code of sending ad request and creating MoPub ad:
 >     targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
 >     adRequest.targeting = targeting;
 >     
- [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
-            if (error) {
-                // Handle error.
-                NSLog(@"mopub native error: %@", error);
-                
-            } else {
-                
-                NSLog(@"mopub native reponse: %@", response);
-
-                NSDictionary *propertiesDict = response.properties;
-                
-                // All keys can be found in MPNativeAdConstants.h
-                NSArray *impressionTrackerArr = [propertiesDict objectForKey:kImpressionTrackerURLsKey];
-                
-                for (NSURL *trackerURL in impressionTrackerArr) {
+> [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
+>            if (error) {
+>                // Handle error.
+>                NSLog(@"mopub native error: %@", error);
+>                
+>            } else {
+>                
+>                NSLog(@"mopub native reponse: %@", response);
+>
+>                NSDictionary *propertiesDict = response.properties;
+>                
+>                // All keys can be found in MPNativeAdConstants.h
+>                NSArray *impressionTrackerArr = [propertiesDict objectForKey:kImpressionTrackerURLsKey];
+>                
+>                for (NSURL *trackerURL in impressionTrackerArr) {
                     
                     if ([trackerURL absoluteString].length > 0)
                     {
