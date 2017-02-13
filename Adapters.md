@@ -59,31 +59,31 @@ Sample code of sending ad request and creating MoPub ad:
 >                NSArray *impressionTrackerArr = [propertiesDict objectForKey:kImpressionTrackerURLsKey];
 >                
 >                for (NSURL *trackerURL in impressionTrackerArr) {
-                    
-                    if ([trackerURL absoluteString].length > 0)
-                    {
-                        
-                        // Fire tracking pixel
-                        UIWebView* wv = [[UIWebView alloc] initWithFrame:CGRectZero];
-                        NSString* userAgent = [wv stringByEvaluatingJavaScriptFromString:@"navigator.userAgent"];
-                        NSLog(@"userAgent: %@", userAgent);
-                        NSURLSessionConfiguration* conf = [NSURLSessionConfiguration defaultSessionConfiguration];
-                        conf.HTTPAdditionalHeaders = @{ @"User-Agent" : userAgent };
-                        NSURLSession* session = [NSURLSession sessionWithConfiguration:conf];
-                        NSURLSessionDataTask* task = [session dataTaskWithURL:trackerURL completionHandler:
-                                                      ^(NSData *data,NSURLResponse *response, NSError *error){
-                                                          
-                                                          if(error) NSLog(@"err %@",[error description]);
-                                                          
-                                                      }];
-                        [task resume];
-                        
-                    }
-                    
-                }
-
-            }
-    }];
+>                    
+>                    if ([trackerURL absoluteString].length > 0)
+>                    {
+>                        
+>                        // Fire tracking pixel
+>                        UIWebView* wv = [[UIWebView alloc] initWithFrame:CGRectZero];
+>                        NSString* userAgent = [wv stringByEvaluatingJavaScriptFromString:@"navigator.userAgent"];
+>                       NSLog(@"userAgent: %@", userAgent);
+>                        NSURLSessionConfiguration* conf = [NSURLSessionConfiguration defaultSessionConfiguration];
+>                        conf.HTTPAdditionalHeaders = @{ @"User-Agent" : userAgent };
+>                       NSURLSession* session = [NSURLSession sessionWithConfiguration:conf];
+>                        NSURLSessionDataTask* task = [session dataTaskWithURL:trackerURL completionHandler:
+>                                                      ^(NSData *data,NSURLResponse *response, NSError *error){
+>                                                          
+>                                                          if(error) NSLog(@"err %@",[error description]);
+>                                                          
+>                                                      }];
+>                        [task resume];
+>                        
+>                    }
+>                    
+>                }
+>
+>            }
+>    }];
 
 1. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
  
