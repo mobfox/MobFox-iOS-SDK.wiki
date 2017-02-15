@@ -57,6 +57,31 @@ MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings 
                  NSDictionary *propertiesDict = response.properties;
                  
                  // All keys can be found in MPNativeAdConstants.h
+                 NSArray *impressionTrackerArr = [propertiesDict objectForKey:kImpressionTrackerURLsKey];
+                
+                for (NSURL *trackerURL in impressionTrackerArr) {
+                    
+                    if ([trackerURL absoluteString].length > 0)
+                    {
+                        
+                        // Fire tracking pixel
+                        UIWebView* wv = [[UIWebView alloc] initWithFrame:CGRectZero];
+                        NSString* userAgent = [wv stringByEvaluatingJavaScriptFromString:@"navigator.userAgent"];
+                        NSURLSessionConfiguration* conf = [NSURLSessionConfiguration              defaultSessionConfiguration];
+                        conf.HTTPAdditionalHeaders = @{ @"User-Agent" : userAgent };
+                        NSURLSession* session = [NSURLSession sessionWithConfiguration:conf];
+                        NSURLSessionDataTask* task = [session dataTaskWithURL:trackerURL completionHandler:
+                                                      ^(NSData *data,NSURLResponse *response, NSError *error){
+                                                          
+                                                          if(error) NSLog(@"err %@",[error description]);
+                                                          
+                                                      }];
+                        [task resume];
+                        
+                    }
+                    
+                }
+
 
                  
  
