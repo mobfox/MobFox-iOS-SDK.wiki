@@ -45,7 +45,7 @@ MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings 
       targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
       adRequest.targeting = targeting;
       
-  [adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
+[adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
              if (error) {
                  // Handle error.
                  NSLog(@"mopub native error: %@", error);
