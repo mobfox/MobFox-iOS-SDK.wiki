@@ -15,13 +15,15 @@ Adapters enable you to use the MobFox SDK inside another ad network SDK. This en
 1. Add the files in [/Adapters/AdMob](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/AdMob) to your project.
 1. Install the AdMob SDK and also add to your project the ```Mediation``` directory which is in the path GoogleMobileAdsSdkiOS-#VERSION_NUMBER#/GoogleMobileAds.framework/Headers/Mediation.
 1. In your AdMob control panel:
- *  Click the ```Monetize``` tab.
- *  Under ```All Apps``` select your app.
- *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
- *  Click the ```+ New ad network``` button.
- *  Select ```MobFox``` ad network.
- * In the form fill:
- * ```Publisher Site ID``` (your MobFox publication hash)
+ *  Select ```Mediation``` from Admob menu.
+ *  Under ```Mediation group``` select the desired mediation group to edit, or create a new one.
+ *  Under ```Ad units``` add Ad-unit if you haven't already done so.
+ *  Under ```Ad sources```, click ```ADD AD NETWORK```.
+ *  Select ```MobFox``` from the list.
+ *  Set the desired ```eCPM``` ad network.
+ *  Enter your MobFox Publisher Site ID (Inventory hash ID).
+ * Click ```Done```
+ * Click ```Save```
 
 More AdMob custom event documentation can be found here: (https://developers.google.com/admob/ios/custom-events).
 
