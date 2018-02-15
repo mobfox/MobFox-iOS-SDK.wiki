@@ -4,7 +4,7 @@ Adapters enable you to use the MobFox SDK inside another ad network SDK. This en
 |------------|-----------------------------------------------------------------------------------|--------------------------------------------------------------|---------------------------------------------------------------|
 | MoPub      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#mopub)     |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#mopub) | -  |
 | AdMob      | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#admob)     |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#admob)| -                                                             |
-| Smaato     | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)   |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)| [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato) |
+| Smaato     | [Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)   |[Yes](https://github.com/mobfox/MobFox-iOS-SDK/wiki/Adapters#smaato)| - |
 
 
 # AdMob
