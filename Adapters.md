@@ -34,63 +34,7 @@ Identical to the GAD Ad above.
 # MoPub
 
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
-1. Add the files in [/Adapters/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/MoPub) to your project. ** Within the class MPMobFoxNativeAdRenderer (inside the function: rendererConfigurationWithRendererSettings:) define the mediation SDK's classes. add each class name to the mutable array (MoPubNativeAdapterMobFox already defined).
-
-Sample code of sending ad request and creating MoPub ad:
-
-
-MPStaticNativeAdRendererSettings *settings = [[MPStaticNativeAdRendererSettings alloc] init];
-      MPNativeAdRendererConfiguration *config = [MPMobFoxNativeAdRenderer rendererConfigurationWithRendererSettings:settings];
-      
-      MPNativeAdRequest *adRequest = [MPNativeAdRequest requestWithAdUnitIdentifier:@"your-mopub-inventory-hash" rendererConfigurations:@[config]];
-      MPNativeAdRequestTargeting *targeting = [MPNativeAdRequestTargeting targeting];
-      targeting.desiredAssets = [NSSet setWithObjects:kAdTitleKey, kAdTextKey, kAdCTATextKey, kAdIconImageKey, kAdMainImageKey, kAdStarRatingKey, nil];
-      adRequest.targeting = targeting;
-      
-[adRequest startWithCompletionHandler:^(MPNativeAdRequest *request, MPNativeAd *response, NSError *error) {
-             if (error) {
-                 // Handle error.
-                 NSLog(@"mopub native error: %@", error);
-                 
-             } else {
-                 
-                 NSLog(@"mopub native reponse: %@", response);
- 
-                 NSDictionary *propertiesDict = response.properties;
-                 
-                 // All keys can be found in MPNativeAdConstants.h
-                 NSArray *impressionTrackerArr = [propertiesDict objectForKey:kImpressionTrackerURLsKey];
-                
-                for (NSURL *trackerURL in impressionTrackerArr) {
-                    
-                    if ([trackerURL absoluteString].length > 0)
-                    {
-                        
-                        // Fire tracking pixel
-                        UIWebView* wv = [[UIWebView alloc] initWithFrame:CGRectZero];
-                        NSString* userAgent = [wv stringByEvaluatingJavaScriptFromString:@"navigator.userAgent"];
-                        NSURLSessionConfiguration* conf = [NSURLSessionConfiguration              defaultSessionConfiguration];
-                        conf.HTTPAdditionalHeaders = @{ @"User-Agent" : userAgent };
-                        NSURLSession* session = [NSURLSession sessionWithConfiguration:conf];
-                        NSURLSessionDataTask* task = [session dataTaskWithURL:trackerURL completionHandler:
-                                                      ^(NSData *data,NSURLResponse *response, NSError *error){
-                                                          
-                                                          if(error) NSLog(@"err %@",[error description]);
-                                                          
-                                                      }];
-                        [task resume];
-                        
-                    }
-                    
-                }
-
-
-                 
- 
-             }
-     }];
-
-
+1. Add the files in [/Adapters/MoPub](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib/tree/master/Adapters/MoPub) to your project.
 1. See the docs in MoPub for implementing [custom networks](http://www.mopub.com/resources/docs/mopub-ui-account-setup/ad-network-set-up/).
  
 
