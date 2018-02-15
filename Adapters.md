@@ -49,12 +49,6 @@ Use the _CUSTOM EVENT CLASS_ ```MoPubInterstitialAdapterMobFox``` and in _CUSTOM
 {"invh":"<your-publication-hash>"}
  ```
 
-#### Native Ads
-Use the _CUSTOM EVENT CLASS_ ```MoPubNativeAdapterMobFox``` and in _CUSTOM EVENT CLASS_ DATA input:
- ```
-{"invh":"<your-publication-hash>"}
- ```
-
 # Smaato 
 
 1. Install the [MobFox iOS SDK](https://github.com/mobfox/MobFox-iOS-SDK-Core-Lib#prerequisites) in your project.
